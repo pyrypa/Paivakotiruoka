@@ -6,70 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:Paivakodin ruoka
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-11-30-paivakotiruoka@aromi.hel.fi
-DTSTAMP:20261207T124242Z
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261201
-TRANSP:TRANSPARENT
-SUMMARY:Broilerinjauhelihakastiketta\, Täysjyväriisiä
-DESCRIPTION:Aamupala: Luomuvehnähiutalepuuroa\, Päärynäsosetta\, Juures
- palat\nLounas.: Broilerinjauhelihakastiketta\, Täysjyväriisiä\nKasvislo
- unas: Soija-papupataa\, Täysjyväriisiä\nVälipala: Marjakiisseliä\, S
- ämpylä\, Kikhernelevitettä\, Juurespalat
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-01-paivakotiruoka@aromi.hel.fi
-DTSTAMP:20261207T124242Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-TRANSP:TRANSPARENT
-SUMMARY:Kalamurekepihvit\, Perunat\, Sitruunaista majoneesikastiketta
-DESCRIPTION:Aamupala: Riisipiirakka\, Kananmunaa\, Vihanneksia\nLounas.: Ka
- lamurekepihvit\, Perunat\, Sitruunaista majoneesikastiketta\nKasvislounas:
-  Kreikkalaiset pinaattipyörykät\, Perunat\, Sitruunaista majoneesikastik
- etta\nVälipala: Aprikoosipuuroa\, Hedelmää
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-02-paivakotiruoka@aromi.hel.fi
-DTSTAMP:20261207T124242Z
-DTSTART;VALUE=DATE:20261202
-DTEND;VALUE=DATE:20261203
-TRANSP:TRANSPARENT
-SUMMARY:Jauhislasagnettea\, Ketsuppia
-DESCRIPTION:Aamupala: Luomukaurapuuroa\, Marja-omenasosetta\, Hedelmää\nL
- ounas.: Jauhislasagnettea\, Ketsuppia\nKasvislounas: Jauhislasagnettea\, K
- etsuppia\nVälipala: Täysmehua\, Ruisleipää\, Juustoa\, Vihanneksia
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-03-paivakotiruoka@aromi.hel.fi
-DTSTAMP:20261207T124242Z
-DTSTART;VALUE=DATE:20261203
-DTEND;VALUE=DATE:20261204
-TRANSP:TRANSPARENT
-SUMMARY:Kirjolohikeittoa\, Sämpylä\, Hedelmää
-DESCRIPTION:Aamupala: Luomuruishiutalepuuroa\, Persikkasosetta\, Juurespala
- t\nLounas.: Kirjolohikeittoa\, Sämpylä\, Hedelmää\nKasvislounas: Väli
- meren Quornkeittoa\, Sämpylä\, Hedelmää\nVälipala: Luomujogurttia\, M
- arjasose\, Moniviljasämpylä\, Vihanneksia
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-04-paivakotiruoka@aromi.hel.fi
-DTSTAMP:20261207T124242Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-TRANSP:TRANSPARENT
-SUMMARY:Paistettuja broilerin paistileikkeitä\, Perunat\, Pippurikastikett
- a\, Parsakaalia\, Ruisleipää\, Kaakaokakkua
-DESCRIPTION:Aamupala: Neljän viljan luomuhiutalevelli\, Täysjyväleipää
- \, Hedelmää\nLounas.: Paistettuja broilerin paistileikkeitä\, Perunat\,
-  Pippurikastiketta\, Parsakaalia\, Ruisleipää\, Kaakaokakkua\nKasvisloun
- as: Härkäpapupihvit\, Perunat\, Pippurikastiketta\, Parsakaalia\, Ruisle
- ipää\, Kaakaokakkua\nVälipala: Mansikkakeittoa\, Vaaleaa leipää\, Kan
- anmunaa\, Juurespalat
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-07-paivakotiruoka@aromi.hel.fi
-DTSTAMP:20261207T124242Z
+DTSTAMP:20261214T183416Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 TRANSP:TRANSPARENT
@@ -80,7 +18,7 @@ DESCRIPTION:Aamupala: Luomuohrahiutalepuuroa\, Hedelmää\nLounas.: Broiler
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-08-paivakotiruoka@aromi.hel.fi
-DTSTAMP:20261207T124242Z
+DTSTAMP:20261214T183416Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 TRANSP:TRANSPARENT
@@ -92,7 +30,7 @@ DESCRIPTION:Aamupala: Luomujogurttia\, Marjasose\, Sämpylä\, Vihanneksia\
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-09-paivakotiruoka@aromi.hel.fi
-DTSTAMP:20261207T124242Z
+DTSTAMP:20261214T183416Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 TRANSP:TRANSPARENT
@@ -104,7 +42,7 @@ DESCRIPTION:Aamupala: Luomuruishiutalepuuroa\, Banaanisosetta\, Vaaleaa lei
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-10-paivakotiruoka@aromi.hel.fi
-DTSTAMP:20261207T124242Z
+DTSTAMP:20261214T183416Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 TRANSP:TRANSPARENT
@@ -122,7 +60,7 @@ DESCRIPTION:Aamupala: Luomukaurapuuroa\, Hedelmää\, Juurespalat\nLounas.:
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-11-paivakotiruoka@aromi.hel.fi
-DTSTAMP:20261207T124242Z
+DTSTAMP:20261214T183416Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 TRANSP:TRANSPARENT
@@ -134,7 +72,7 @@ DESCRIPTION:Aamupala: Täysjyvä-mannapuuroa\, Marja-omenasosetta\, Juuresp
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-14-paivakotiruoka@aromi.hel.fi
-DTSTAMP:20261207T124242Z
+DTSTAMP:20261214T183416Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 TRANSP:TRANSPARENT
@@ -146,7 +84,7 @@ DESCRIPTION:Aamupala: Luomuvehnähiutalepuuroa\, Persikkasosetta\, Juurespa
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-15-paivakotiruoka@aromi.hel.fi
-DTSTAMP:20261207T124242Z
+DTSTAMP:20261214T183416Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 TRANSP:TRANSPARENT
@@ -158,7 +96,7 @@ DESCRIPTION:Aamupala: Kaakaota\, Ruisleipää\, Kikhernelevitettä\, Hedelm
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-16-paivakotiruoka@aromi.hel.fi
-DTSTAMP:20261207T124242Z
+DTSTAMP:20261214T183416Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 TRANSP:TRANSPARENT
@@ -172,7 +110,7 @@ DESCRIPTION:Aamupala: Luomuruishiutalepuuroa\, Marja-omenasosetta\, Vihanne
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-17-paivakotiruoka@aromi.hel.fi
-DTSTAMP:20261207T124242Z
+DTSTAMP:20261214T183416Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 TRANSP:TRANSPARENT
@@ -186,7 +124,7 @@ DESCRIPTION:Aamupala: Kaurahiutalevelliä luomukaurasta\, Hedelmää\, Viha
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-paivakotiruoka@aromi.hel.fi
-DTSTAMP:20261207T124242Z
+DTSTAMP:20261214T183416Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 TRANSP:TRANSPARENT
@@ -198,7 +136,7 @@ DESCRIPTION:Aamupala: Luonnonjogurttia\, Hedelmämysliä\, Sämpylä\, Viha
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-21-paivakotiruoka@aromi.hel.fi
-DTSTAMP:20261207T124242Z
+DTSTAMP:20261214T183416Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 TRANSP:TRANSPARENT
@@ -210,7 +148,7 @@ DESCRIPTION:Aamupala: Luomukaurapuuroa\, Päärynäsosetta\, Vihanneksia\nL
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-22-paivakotiruoka@aromi.hel.fi
-DTSTAMP:20261207T124242Z
+DTSTAMP:20261214T183416Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 TRANSP:TRANSPARENT
@@ -224,7 +162,7 @@ DESCRIPTION:Aamupala: Täysmehua\, Sämpylä\, Juustoa\, Juurespalat\nLouna
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-23-paivakotiruoka@aromi.hel.fi
-DTSTAMP:20261207T124242Z
+DTSTAMP:20261214T183416Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 TRANSP:TRANSPARENT
@@ -236,7 +174,7 @@ DESCRIPTION:Aamupala: Neljänviljan luomuhiutalepuuroa\, Hedelmää\, Täys
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-28-paivakotiruoka@aromi.hel.fi
-DTSTAMP:20261207T124242Z
+DTSTAMP:20261214T183416Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 TRANSP:TRANSPARENT
@@ -248,7 +186,7 @@ DESCRIPTION:Aamupala: Luomuohrahiutalepuuroa\, Banaanisosetta\, Juurespalat
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-29-paivakotiruoka@aromi.hel.fi
-DTSTAMP:20261207T124242Z
+DTSTAMP:20261214T183416Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 TRANSP:TRANSPARENT
@@ -262,7 +200,7 @@ DESCRIPTION:Aamupala: Täysmehua\, Sämpylä\, Sulatejuustoa\, Vihanneksia\
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-30-paivakotiruoka@aromi.hel.fi
-DTSTAMP:20261207T124242Z
+DTSTAMP:20261214T183416Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 TRANSP:TRANSPARENT
@@ -274,7 +212,7 @@ DESCRIPTION:Aamupala: Luomuvehnähiutalepuuroa\, Marjasurvosta\, Hedelmää
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-31-paivakotiruoka@aromi.hel.fi
-DTSTAMP:20261207T124242Z
+DTSTAMP:20261214T183416Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 TRANSP:TRANSPARENT
@@ -286,7 +224,7 @@ DESCRIPTION:Aamupala: Neljän viljan luomuhiutalevelli\, Moniviljasämpylä
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-04-paivakotiruoka@aromi.hel.fi
-DTSTAMP:20261207T124242Z
+DTSTAMP:20261214T183416Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 TRANSP:TRANSPARENT
@@ -298,7 +236,7 @@ DESCRIPTION:Aamupala: Luomukaurapuuroa\, Hedelmää\nLounas.: Liha-makaroni
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-05-paivakotiruoka@aromi.hel.fi
-DTSTAMP:20261207T124242Z
+DTSTAMP:20261214T183416Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 TRANSP:TRANSPARENT
@@ -310,7 +248,7 @@ DESCRIPTION:Aamupala: Luomujogurttia\, Marjasose\, Vaaleaa leipää\, Vihan
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-07-paivakotiruoka@aromi.hel.fi
-DTSTAMP:20261207T124242Z
+DTSTAMP:20261214T183416Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 TRANSP:TRANSPARENT
@@ -322,7 +260,7 @@ DESCRIPTION:Aamupala: Kaakaota\, Ruisleipää\, Maksamakkaraa\, Hedelmää\
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-08-paivakotiruoka@aromi.hel.fi
-DTSTAMP:20261207T124242Z
+DTSTAMP:20261214T183416Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 TRANSP:TRANSPARENT
@@ -335,7 +273,7 @@ DESCRIPTION:Aamupala: Neljänviljan luomuhiutalepuuroa\, Banaanisosetta\, J
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-11-paivakotiruoka@aromi.hel.fi
-DTSTAMP:20261207T124242Z
+DTSTAMP:20261214T183416Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 TRANSP:TRANSPARENT
@@ -347,18 +285,18 @@ DESCRIPTION:Aamupala: Luomuvehnähiutalepuuroa\, Päärynäsosetta\, Juures
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-12-paivakotiruoka@aromi.hel.fi
-DTSTAMP:20261207T124242Z
+DTSTAMP:20261214T183416Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 TRANSP:TRANSPARENT
 SUMMARY:Kalakeittoa\, Sämpylä\, Hedelmää
 DESCRIPTION:Aamupala: Riisipiirakka\, Kananmunaa\, Vihanneksia\nLounas.: Ka
- lakeittoa\, Sämpylä\, Hedelmää\nKasvislounas: Välimeren Quornkeittoa\
- , Sämpylä\, Hedelmää\nVälipala: Aprikoosipuuroa\, Hedelmää
+ lakeittoa\, Sämpylä\, Hedelmää\nKasvislounas: Linssi-tomaattikeittoa\,
+  Sämpylä\, Hedelmää\nVälipala: Aprikoosipuuroa\, Hedelmää
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-13-paivakotiruoka@aromi.hel.fi
-DTSTAMP:20261207T124242Z
+DTSTAMP:20261214T183416Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 TRANSP:TRANSPARENT
@@ -370,7 +308,7 @@ DESCRIPTION:Aamupala: Luomukaurapuuroa\, Marja-omenasosetta\, Hedelmää\nL
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-14-paivakotiruoka@aromi.hel.fi
-DTSTAMP:20261207T124242Z
+DTSTAMP:20261214T183416Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 TRANSP:TRANSPARENT
@@ -383,7 +321,7 @@ DESCRIPTION:Aamupala: Luomuruishiutalepuuroa\, Persikkasosetta\, Juurespala
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-15-paivakotiruoka@aromi.hel.fi
-DTSTAMP:20261207T124242Z
+DTSTAMP:20261214T183416Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 TRANSP:TRANSPARENT
@@ -396,7 +334,7 @@ DESCRIPTION:Aamupala: Neljän viljan luomuhiutalevelli\, Täysjyväleipää
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-18-paivakotiruoka@aromi.hel.fi
-DTSTAMP:20261207T124242Z
+DTSTAMP:20261214T183416Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
 TRANSP:TRANSPARENT
@@ -407,7 +345,7 @@ DESCRIPTION:Aamupala: Luomuohrahiutalepuuroa\, Hedelmää\nLounas.: Broiler
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-19-paivakotiruoka@aromi.hel.fi
-DTSTAMP:20261207T124242Z
+DTSTAMP:20261214T183416Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 TRANSP:TRANSPARENT
@@ -419,7 +357,7 @@ DESCRIPTION:Aamupala: Luomujogurttia\, Marjasose\, Sämpylä\, Vihanneksia\
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-20-paivakotiruoka@aromi.hel.fi
-DTSTAMP:20261207T124242Z
+DTSTAMP:20261214T183416Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 TRANSP:TRANSPARENT
@@ -431,7 +369,7 @@ DESCRIPTION:Aamupala: Luomuruishiutalepuuroa\, Banaanisosetta\, Vaaleaa lei
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-21-paivakotiruoka@aromi.hel.fi
-DTSTAMP:20261207T124242Z
+DTSTAMP:20261214T183416Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 TRANSP:TRANSPARENT
@@ -443,7 +381,7 @@ DESCRIPTION:Aamupala: Luomukaurapuuroa\, Hedelmää\, Täysjyväleipää\,
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-22-paivakotiruoka@aromi.hel.fi
-DTSTAMP:20261207T124242Z
+DTSTAMP:20261214T183416Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 TRANSP:TRANSPARENT
@@ -454,7 +392,7 @@ DESCRIPTION:Aamupala: Täysjyvä-mannapuuroa\, Marja-omenasosetta\, Juuresp
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-25-paivakotiruoka@aromi.hel.fi
-DTSTAMP:20261207T124242Z
+DTSTAMP:20261214T183416Z
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270126
 TRANSP:TRANSPARENT
@@ -466,7 +404,7 @@ DESCRIPTION:Aamupala: Luomuvehnähiutalepuuroa\, Persikkasosetta\, Juurespa
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-26-paivakotiruoka@aromi.hel.fi
-DTSTAMP:20261207T124242Z
+DTSTAMP:20261214T183416Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 TRANSP:TRANSPARENT
@@ -478,7 +416,7 @@ DESCRIPTION:Aamupala: Kaakaota\, Ruisleipää\, Kikhernelevitettä\, Hedelm
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-27-paivakotiruoka@aromi.hel.fi
-DTSTAMP:20261207T124242Z
+DTSTAMP:20261214T183416Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 TRANSP:TRANSPARENT
@@ -491,7 +429,7 @@ DESCRIPTION:Aamupala: Luomuruishiutalepuuroa\, Marja-omenasosetta\, Vihanne
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-28-paivakotiruoka@aromi.hel.fi
-DTSTAMP:20261207T124242Z
+DTSTAMP:20261214T183416Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 TRANSP:TRANSPARENT
@@ -503,7 +441,7 @@ DESCRIPTION:Aamupala: Kaurahiutalevelliä luomukaurasta\, Hedelmää\, Viha
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-29-paivakotiruoka@aromi.hel.fi
-DTSTAMP:20261207T124242Z
+DTSTAMP:20261214T183416Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 TRANSP:TRANSPARENT
@@ -515,7 +453,7 @@ DESCRIPTION:Aamupala: Luonnonjogurttia\, Hedelmämysliä\, Sämpylä\, Viha
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-01-paivakotiruoka@aromi.hel.fi
-DTSTAMP:20261207T124242Z
+DTSTAMP:20261214T183416Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 TRANSP:TRANSPARENT
@@ -527,7 +465,7 @@ DESCRIPTION:Aamupala: Luomukaurapuuroa\, Päärynäsosetta\, Vihanneksia\nL
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-02-paivakotiruoka@aromi.hel.fi
-DTSTAMP:20261207T124242Z
+DTSTAMP:20261214T183416Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 TRANSP:TRANSPARENT
@@ -539,7 +477,7 @@ DESCRIPTION:Aamupala: Täysmehua\, Sämpylä\, Juustoa\, Hedelmää\nLounas
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-03-paivakotiruoka@aromi.hel.fi
-DTSTAMP:20261207T124242Z
+DTSTAMP:20261214T183416Z
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270204
 TRANSP:TRANSPARENT
@@ -552,19 +490,19 @@ DESCRIPTION:Aamupala: Neljänviljan luomuhiutalepuuroa\, Hedelmää\, Juure
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-04-paivakotiruoka@aromi.hel.fi
-DTSTAMP:20261207T124242Z
+DTSTAMP:20261214T183416Z
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
 TRANSP:TRANSPARENT
 SUMMARY:Kirjolohikeittoa\, Ruisleipää\, Hedelmää
 DESCRIPTION:Aamupala: Luomuruishiutalepuuroa\, Banaanisosetta\, Vihanneksia
- \nLounas.: Kirjolohikeittoa\, Ruisleipää\, Hedelmää\nKasvislounas: Lin
- ssi-tomaattikeittoa\, Ruisleipää\, Hedelmää\nVälipala: Aprikoosirahka
- a\, Vaaleaa leipää\, Vihanneksia
+ \nLounas.: Kirjolohikeittoa\, Ruisleipää\, Hedelmää\nKasvislounas: Vä
+ limeren Quornkeittoa\, Ruisleipää\, Hedelmää\nVälipala: Aprikoosirahk
+ aa\, Vaaleaa leipää\, Vihanneksia
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-05-paivakotiruoka@aromi.hel.fi
-DTSTAMP:20261207T124242Z
+DTSTAMP:20261214T183416Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 TRANSP:TRANSPARENT
@@ -574,5 +512,66 @@ DESCRIPTION:Aamupala: Luomuohrahiutalepuuroa\, Marjasose\, Täysjyväleipä
  aattikastiketta\nKasvislounas: Paprika-papupihvit\, Perunat\, Italialaista
   tomaattikastiketta\nVälipala: Täysmehua\, Vaaleaa leipää\, Vihanneksi
  a\, Juustoa\, TAI\, Runeberginpiirakkaa
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-08-paivakotiruoka@aromi.hel.fi
+DTSTAMP:20261214T183416Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+TRANSP:TRANSPARENT
+SUMMARY:Kalkkunakastiketta\, Täysjyväriisiä
+DESCRIPTION:Aamupala: Luomuohrahiutalepuuroa\, Banaanisosetta\, Juurespalat
+ \nLounas.: Kalkkunakastiketta\, Täysjyväriisiä\nKasvislounas: Luomutofu
+ kormaa\, Täysjyväriisiä\nVälipala: Mangolassi juotavaa jogurtti\, Moni
+ viljasämpylä\, Vihanneksia
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-09-paivakotiruoka@aromi.hel.fi
+DTSTAMP:20261214T183416Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+TRANSP:TRANSPARENT
+SUMMARY:Hernekeittoa\, Sinappia\, Ruisleipää\, Laskiaispulla
+DESCRIPTION:Aamupala: Sämpylä\, Sulatejuustoa\, Täysmehua\, Vihanneksia\
+ nLounas.: Hernekeittoa\, Sinappia\, Ruisleipää\, Laskiaispulla\nKasvislo
+ unas: Kasvis-hernekeittoa\, Sinappia\, Ruisleipää\, Laskiaispulla\nVäli
+ pala: Mustaherukkapuuroa\, Marjoja\, Juurespalat
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-10-paivakotiruoka@aromi.hel.fi
+DTSTAMP:20261214T183416Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+TRANSP:TRANSPARENT
+SUMMARY:Tomaattiset kasvispihvit\, Perunasosetta\, Aurinkoista porkkanakast
+ iketta\, Sämpylä
+DESCRIPTION:Aamupala: Luomuvehnähiutalepuuroa\, Marjasurvosta\, Hedelmää
+ \nLounas.: Tomaattiset kasvispihvit\, Perunasosetta\, Aurinkoista porkkana
+ kastiketta\, Sämpylä\nKasvislounas: Tomaattiset kasvispihvit\, Perunasos
+ etta\, Aurinkoista porkkanakastiketta\, Sämpylä\nVälipala: Marjakiissel
+ iä\, Sämpylä\, Kikhernelevitettä\, Vihanneksia
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-11-paivakotiruoka@aromi.hel.fi
+DTSTAMP:20261214T183416Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+TRANSP:TRANSPARENT
+SUMMARY:Kirjolohikiusausta
+DESCRIPTION:Aamupala: Neljän viljan luomuhiutalevelli\, Moniviljasämpylä
+ \, Juurespalat\nLounas.: Kirjolohikiusausta\nKasvislounas: Kasvis-kikherne
+ kiusausta\nVälipala: Pannukakkua\, Marjasurvosta\, Vihanneksia
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-12-paivakotiruoka@aromi.hel.fi
+DTSTAMP:20261214T183416Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+TRANSP:TRANSPARENT
+SUMMARY:Broilerinjauheliharagua\, Täysjyväkierrepastaa\, Ketsuppia
+DESCRIPTION:Aamupala: Luomukaurapuuroa\, Hedelmää\, Vihanneksia\nLounas.:
+  Broilerinjauheliharagua\, Täysjyväkierrepastaa\, Ketsuppia\nKasvislouna
+ s: Hernerouhebolognesea\, Täysjyväkierrepastaa\, Ketsuppia\nVälipala: T
+ alon tapaan
 END:VEVENT
 END:VCALENDAR
